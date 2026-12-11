@@ -1,0 +1,41 @@
+body {
+  color: #f000000;
+  background-color: #a8e4a0;
+  font-family: Arial;
+  text-align: center;
+}
+
+p {
+  font-size:14pt;
+}
+
+li {
+  padding-bottom: 5px;
+  text-align: left;
+  font-size:10pt;
+}
+
+h1 {
+  color: yellow;
+}
+
+h2 {
+  padding-top: 50px;
+}
+header {
+background-color: steelblue;
+color: white;
+padding: 20px;
+text-align: center;
+}
+footer {
+background-color: silver;
+padding: 100px;
+}
+
+hr {
+margin: 30px 0;
+}
+.farbig {
+border: 2px solid steelblue;
+}
